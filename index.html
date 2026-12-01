@@ -149,6 +149,13 @@ details>.body{padding:2px 18px 10px}
 details[open]{background:#fff;box-shadow:var(--shadow)}
 .drill+details,.drill+details+details{margin-left:46px}
 /* 이전/다음 */
+.minihead{display:flex;justify-content:space-between;align-items:center;margin:0 4px 12px;font-size:13px;color:var(--faint)}
+.minihead a{color:var(--soft);text-decoration:none;font-weight:600}.minihead a:hover{text-decoration:underline}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 22px}
+.pager a{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px 20px;text-decoration:none;color:var(--ink);transition:transform .12s}
+.pager a:hover{transform:translateY(-2px)}
+.pager a small{display:block;color:var(--faint);font-size:13px}.pager a b{font-size:16px}
+.pager a.next{text-align:right;grid-column:2}
 .pn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}
 .pn a{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 20px;text-decoration:none;color:var(--ink)}
 .pn a small{display:block;color:var(--faint);font-size:13px}
@@ -344,13 +351,24 @@ async function renderChapter(p, cat) {
   });
   secs.forEach(s => $$("h3", s.el).forEach(h => { if (/비슷한 유형/.test(h.textContent)) { h.classList.add("practice"); h.innerHTML = "✏️ 직접 풀어 보기 <small style='font-weight:500;opacity:.8'>· 비슷한 유형</small>"; } const lv={"기본":["l1","🌱 기본"],"실력":["l2","💪 실력"],"도전":["l3","🔥 도전"]}[h.textContent.trim()]; if (lv) { h.classList.add("level", lv[0]); h.textContent = lv[1]; } }));
 
-  // 목차
-  let toc = `<b>이 단원의 차례</b>`, lastKind = "";
-  const grpName = { concept: "개념", example: "예제", exercise: "마무리", summary: "마무리", intro: "" };
+  // ── 쪽 나누기: 시작(머리말+시작하며) / 개념·예제 하나씩 / 연습문제 / 정리 ──
+  const pages = [{ id: "start", title: "단원 시작", kind: "intro", icon: "🚀", els: [] }];
+  const introEls = pages[0].els;
+  introEls.push(...(() => { const w = document.createElement("div"); w.innerHTML = head; return [...w.childNodes]; })());
+  if (pre.textContent.trim()) { const s = document.createElement("section"); s.className = "sec"; s.appendChild(pre); introEls.push(s); }
   secs.forEach(s => {
-    if (grpName[s.kind] && grpName[s.kind] !== grpName[lastKind]) toc += `<div class="grp">${grpName[s.kind]}</div>`;
-    lastKind = s.kind;
-    toc += `<a href="#${s.h.id}" data-id="${s.h.id}"><i>${ICON[s.kind] || "•"}</i><span>${s.h.dataset.short}</span></a>`;
+    if (s.kind === "intro") introEls.push(s.el);
+    else pages.push({ id: s.h.id, title: s.h.dataset.short, kind: s.kind, icon: ICON[s.kind] || "•", els: [s.el] });
+  });
+
+  // 차례(왼쪽 메뉴): 항목을 누르면 그 쪽만 보인다
+  const grpName = { concept: "개념", example: "예제", exercise: "마무리", summary: "마무리" };
+  let toc = `<b>이 단원의 차례</b>`, lastGrp = "";
+  pages.forEach(pg => {
+    const g = grpName[pg.kind] || "";
+    if (g && g !== lastGrp) toc += `<div class="grp">${g}</div>`;
+    lastGrp = g;
+    toc += `<a href="#${pg.id}" data-id="${pg.id}"><i>${pg.icon}</i><span>${pg.title}</span></a>`;
   });
 
   let nav = `<div class="pn">`;
@@ -359,27 +377,49 @@ async function renderChapter(p, cat) {
   if (next && next.course === me.course) nav += `<a class="next" href="?p=${encodeURI(next.path)}"><small>다음 단원 →</small><b>${next.no}. ${next.title}</b></a>`;
   nav += `</div>`;
 
-  app.innerHTML = `<div class="page"><nav class="toc" id="toc">${toc}</nav><main id="main">${head}</main></div>`;
-  const main = $("#main");
-  if (pre.textContent.trim()) { const s = document.createElement("section"); s.className = "sec"; s.appendChild(pre); main.appendChild(s); }
-  secs.forEach(s => main.appendChild(s.el));
-  main.insertAdjacentHTML("beforeend", (me ? nav : "") + `<footer>틀린 곳을 발견하면 <a href="https://github.com/linguawalk/math-arena/issues">알려 주세요</a>.</footer>`);
+  app.innerHTML = `<div class="page"><nav class="toc" id="toc">${toc}</nav><main id="main"></main></div>`;
+  const main = $("#main"), chTitle = h1 ? (m ? m[2] : h1.textContent) : "";
+  pages.forEach((pg, i) => {
+    const d = document.createElement("div"); d.className = "pg"; d.dataset.id = pg.id; d.hidden = true;
+    if (i > 0) d.insertAdjacentHTML("beforeend", `<div class="minihead"><a href="#start">${chTitle}</a><span>${i} / ${pages.length - 1}</span></div>`);
+    pg.els.forEach(e => d.appendChild(e));
+    const pv = pages[i - 1], nx = pages[i + 1];
+    let pager = `<div class="pager">`;
+    pager += pv ? `<a href="#${pv.id}"><small>← 이전</small><b>${pv.title}</b></a>` : `<span></span>`;
+    pager += nx ? `<a class="next" href="#${nx.id}"><small>${i === 0 ? "시작하기 →" : "다음 →"}</small><b>${nx.title}</b></a>` : `<span></span>`;
+    d.insertAdjacentHTML("beforeend", pager + `</div>`);
+    if (!nx) d.insertAdjacentHTML("beforeend", (me ? nav : "") + `<footer>틀린 곳을 발견하면 <a href="https://github.com/linguawalk/math-arena/issues">알려 주세요</a>.</footer>`);
+    main.appendChild(d);
+  });
   document.title = (h1 ? h1.textContent : "math-arena") + " · math-arena";
 
-  // 학습 기록, 목차 강조, 진행 막대
+  // 학습 기록, 쪽 전환
   const seen = store.get("seen") || {}; seen[p] = Date.now(); store.set("seen", seen);
   const links = $$("#toc a"), tb = $("#tocbtn"); tb.hidden = false;
   tb.onclick = () => $("#toc").classList.toggle("open");
-  links.forEach(a => a.addEventListener("click", () => $("#toc").classList.remove("open")));
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) {
-    links.forEach(a => a.classList.toggle("on", a.dataset.id === e.target.querySelector("h2").id)); } }), { rootMargin: "-40% 0px -55% 0px" });
-  secs.forEach(s => io.observe(s.el));
-  if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
+  const show = (id, scroll = true) => {
+    let el = id ? document.getElementById(id) : null, pgEl = el && el.closest(".pg");
+    if (!pgEl) { pgEl = main.querySelector(".pg"); el = null; }
+    const pid = pgEl.dataset.id;
+    $$(".pg", main).forEach(x => x.hidden = x !== pgEl);
+    links.forEach(a => { const on = a.dataset.id === pid; a.classList.toggle("on", on); if (on && scroll) a.scrollIntoView({ block: "nearest" }); });
+    $("#toc").classList.remove("open");
+    if (scroll) { if (el && el.tagName !== "H2") el.scrollIntoView(); else scrollTo({ top: 0 }); }
+    const i = pages.findIndex(x => x.id === pid);
+    $("#bar").style.width = (pages.length > 1 ? i / (pages.length - 1) * 100 : 100).toFixed(1) + "%";
+  };
+  const curId = () => decodeURIComponent(location.hash.slice(1));
+  app.addEventListener("click", e => {
+    const a = e.target.closest("a[href^='#']"); if (!a || e.metaKey || e.ctrlKey) return;
+    e.preventDefault(); const id = decodeURIComponent(a.getAttribute("href").slice(1));
+    if (curId() !== id) history.pushState(null, "", "#" + id); show(id);
+  });
+  window.addEventListener("hashchange", () => show(curId()));
+  show(curId(), !!location.hash);
 }
 
 window.addEventListener("scroll", () => {
-  const h = document.documentElement, r = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight);
-  $("#bar").style.width = (r * 100).toFixed(1) + "%"; $("#totop").classList.toggle("show", h.scrollTop > 600);
+  $("#totop").classList.toggle("show", document.documentElement.scrollTop > 600);
 }, { passive: true });
 $("#totop").onclick = () => scrollTo({ top: 0 });
 
