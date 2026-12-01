@@ -85,6 +85,8 @@ section.sec>h2 .pill{flex:none;font-size:13px;font-weight:800;padding:4px 10px;b
 .sec.exercise>h2 .pill{background:var(--mint-soft);color:var(--mint)}
 .sec.summary>h2 .pill{background:var(--sky-soft);color:var(--sky)}
 h3{font-size:19px;margin:28px 0 10px;scroll-margin-top:80px}
+h3.level{display:inline-flex;align-items:center;gap:8px;font-size:16px;padding:6px 14px;border-radius:999px;margin:34px 0 12px}
+h3.level.l1{background:#E6FCF5;color:#087F5B}h3.level.l2{background:#EDF2FF;color:#364FC7}h3.level.l3{background:#FFF0F6;color:#C2255C}
 h3.practice{display:flex;align-items:center;gap:10px;margin:30px -30px 14px;padding:12px 30px;background:linear-gradient(90deg,var(--mint-soft),transparent);color:#087F5B;font-size:17px}
 p{margin:.7em 0}
 ul,ol{padding-left:1.4em}li{margin:.3em 0}
@@ -340,7 +342,7 @@ async function renderChapter(p, cat) {
       n.dataset.short = title; cur.appendChild(n);
     } else (cur || pre).appendChild(n);
   });
-  secs.forEach(s => $$("h3", s.el).forEach(h => { if (/비슷한 유형/.test(h.textContent)) { h.classList.add("practice"); h.innerHTML = "✏️ 직접 풀어 보기 <small style='font-weight:500;opacity:.8'>· 비슷한 유형</small>"; } }));
+  secs.forEach(s => $$("h3", s.el).forEach(h => { if (/비슷한 유형/.test(h.textContent)) { h.classList.add("practice"); h.innerHTML = "✏️ 직접 풀어 보기 <small style='font-weight:500;opacity:.8'>· 비슷한 유형</small>"; } const lv={"기본":["l1","🌱 기본"],"실력":["l2","💪 실력"],"도전":["l3","🔥 도전"]}[h.textContent.trim()]; if (lv) { h.classList.add("level", lv[0]); h.textContent = lv[1]; } }));
 
   // 목차
   let toc = `<b>이 단원의 차례</b>`, lastKind = "";
