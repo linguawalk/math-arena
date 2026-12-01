@@ -3,107 +3,390 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>math-arena · 중고등 수학 풀이 노트</title>
-<meta name="description" content="중학·고등 수학 단원별 필수 예제 풀이와 변형 유제">
+<title>math-arena · 혼자서도 이해되는 중고등 수학</title>
+<meta name="description" content="중학·고등 수학을 처음 배우는 학생 눈높이로 풀어 쓴 개념 설명과 예제 풀이, 비슷한 유형 연습">
 <link rel="stylesheet" href="assets/katex/katex.min.css">
 <style>
-:root{--ink:#1F2328;--soft:#59636E;--line:#D1D9E0;--bg:#fff;--box:#F6F8FA;--blue:#0969DA;--quote:#D1D9E0}
+:root{
+  --ink:#1E2433;--soft:#5B6478;--faint:#8A93A6;--line:#E3E7EF;--bg:#F6F8FC;--card:#fff;
+  --brand:#3B5BDB;--brand-soft:#EDF2FF;--mint:#0CA678;--mint-soft:#E6FCF5;--sun:#F59F00;--sun-soft:#FFF9DB;
+  --coral:#E03131;--coral-soft:#FFF5F5;--violet:#7048E8;--violet-soft:#F3F0FF;--sky:#1C7ED6;--sky-soft:#E7F5FF;
+  --radius:16px;--shadow:0 1px 2px rgba(30,36,51,.04),0 4px 16px rgba(30,36,51,.06)
+}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
-header{border-bottom:1px solid var(--line);position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(6px);z-index:2}
-header div{max-width:900px;margin:0 auto;padding:12px 20px;display:flex;gap:14px;align-items:center;font-size:15px}
-header a{color:var(--ink);text-decoration:none;font-weight:700;white-space:nowrap}
-h1,h2,h3,h4{scroll-margin-top:64px}
-header .path{color:var(--soft);font-weight:400;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-header .src{margin-left:auto;font-weight:400;color:var(--blue);white-space:nowrap}
-main{max-width:900px;margin:0 auto;padding:24px 20px 80px;font-size:16.5px}
-a{color:var(--blue)}
-h1{font-size:2em;border-bottom:1px solid var(--line);padding-bottom:.3em;margin:.4em 0 .6em}
-h2{font-size:1.5em;border-bottom:1px solid var(--line);padding-bottom:.3em;margin:1.6em 0 .7em}
-h3{font-size:1.2em;margin:1.4em 0 .5em}
-h4{font-size:1.05em;margin:1.2em 0 .4em}
-hr{border:0;border-top:3px solid var(--line);margin:2.2em 0}
-blockquote{margin:1em 0;padding:.4em 1em;border-left:.25em solid var(--quote);color:var(--soft)}
-blockquote ul{padding-left:1.2em;margin:.3em 0}
-li{margin:.25em 0}
-details{border:1px solid var(--line);border-radius:8px;padding:.3em .9em;margin:.4em 0 1.2em;background:var(--box)}
-details[open]{background:#fff}
-#doc img{display:block;width:100%;max-width:440px;height:auto;margin:.6em auto 1em;border:1px solid var(--line);border-radius:6px}
-summary{cursor:pointer;color:var(--blue);font-size:.95em;padding:.2em 0}
-code{background:var(--box);padding:.15em .35em;border-radius:5px;font-size:.88em}
-table{border-collapse:collapse}td,th{border:1px solid var(--line);padding:6px 12px}
-.katex{font-size:1.07em}
-.katex-display{overflow-x:auto;overflow-y:hidden;padding:4px 0}
-.err{color:#CF222E}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;line-height:1.8;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+/* 상단 바 */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1180px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:12px}
+.logo{white-space:nowrap;flex:none;display:flex;align-items:center;gap:8px;font-weight:800;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:-.3px}
+.logo i{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--brand);color:#fff;font-style:normal;font-size:16px}
+.crumb{min-width:0;flex:1;color:var(--soft);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .gh{margin-left:auto;font-size:13px;color:var(--soft);text-decoration:none;white-space:nowrap}
+.bar{position:absolute;left:0;bottom:-1px;height:3px;background:linear-gradient(90deg,var(--brand),var(--mint));width:0;transition:width .1s}
+/* 홈 */
+.hero{background:linear-gradient(135deg,#3B5BDB 0%,#5C7CFA 55%,#15AABF 100%);color:#fff}
+.hero .in{max-width:1180px;margin:0 auto;padding:56px 20px 64px}
+.hero h1{font-size:clamp(28px,4.4vw,44px);line-height:1.3;margin:0 0 14px;letter-spacing:-1px}
+.hero p{font-size:17px;opacity:.92;margin:0;max-width:640px}
+.hero .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.hero .chips span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);padding:5px 12px;border-radius:999px;font-size:14px}
+.home{max-width:1180px;margin:-32px auto 0;padding:0 20px 80px}
+.how{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:40px}
+.how div{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+.how b{display:block;font-size:15px;margin-bottom:2px}
+.how small{color:var(--soft);font-size:13.5px;line-height:1.6;display:block}
+.how em{font-style:normal;font-size:22px}
+.course{margin-bottom:44px}
+.course>header{display:flex;align-items:baseline;gap:10px;margin-bottom:14px}
+.course>header h2{margin:0;font-size:24px;letter-spacing:-.5px}
+.course>header span{color:var(--soft);font-size:14px}
+.unit{margin:18px 0 8px;font-size:15px;color:var(--soft);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.ch{position:relative;display:flex;flex-direction:column;gap:6px;background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 18px 16px;text-decoration:none;color:var(--ink);border:1px solid transparent;transition:transform .15s,border-color .15s}
+.ch:hover{transform:translateY(-2px);border-color:var(--c,var(--brand))}
+.ch .no{font-size:13px;font-weight:800;color:var(--c,var(--brand));letter-spacing:.5px}
+.ch b{font-size:18px;letter-spacing:-.3px}
+.ch small{color:var(--soft);font-size:14px;line-height:1.6}
+.ch .tag{position:absolute;top:14px;right:14px;font-size:11.5px;padding:2px 8px;border-radius:999px;background:var(--line);color:var(--soft)}
+.ch .tag.new{background:var(--mint-soft);color:var(--mint);font-weight:700}
+.ch .seen{position:absolute;bottom:14px;right:16px;font-size:12px;color:var(--mint)}
+.soon{background:var(--card);border-radius:var(--radius);border:1px dashed var(--line);padding:18px;color:var(--faint);font-size:14.5px}
+/* 단원 페이지 */
+.page{max-width:1180px;margin:0 auto;padding:0 20px 80px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:32px}
+.toc{position:sticky;top:70px;align-self:start;max-height:calc(100vh - 90px);overflow:auto;padding:22px 0 20px;font-size:14px}
+.toc b{display:block;font-size:12px;color:var(--faint);letter-spacing:.5px;margin:0 10px 8px}
+.toc a{display:flex;gap:8px;align-items:flex-start;padding:6px 10px;border-radius:9px;color:var(--soft);text-decoration:none;line-height:1.45}
+.toc a:hover{background:#fff}
+.toc a.on{background:#fff;color:var(--ink);font-weight:700;box-shadow:var(--shadow)}
+.toc a i{font-style:normal;flex:none;width:20px;text-align:center}
+.toc .grp{margin:12px 10px 4px;font-size:12px;color:var(--faint);font-weight:700}
+.tocbtn{display:none}.tocbtn[hidden]{display:none!important}
+main{padding-top:22px;min-width:0}
+.chero{background:var(--card);border-radius:22px;box-shadow:var(--shadow);overflow:hidden;margin-bottom:22px}
+.chero .band{background:linear-gradient(135deg,var(--brand),#15AABF);color:#fff;padding:28px 30px 26px}
+.chero .band small{opacity:.9;font-size:14px}
+.chero h1{margin:4px 0 0;font-size:clamp(26px,3.6vw,36px);letter-spacing:-.8px;line-height:1.3}
+.chero h1 span{opacity:.75;margin-right:10px}
+.goals{padding:20px 30px 24px}
+.goals h4{margin:0 0 8px;font-size:15px;color:var(--brand)}
+.goals ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.goals li{padding-left:28px;position:relative}
+.goals li:before{content:"✓";position:absolute;left:0;top:1px;width:20px;height:20px;border-radius:50%;background:var(--mint-soft);color:var(--mint);font-size:12px;font-weight:800;display:grid;place-items:center}
+section.sec{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:26px 30px 24px;margin-bottom:22px;font-size:16.5px}
+section.sec>h2{margin:0 0 14px;font-size:23px;letter-spacing:-.5px;line-height:1.4;display:flex;gap:12px;align-items:flex-start;scroll-margin-top:80px}
+section.sec>h2 .pill{flex:none;font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;margin-top:4px;letter-spacing:.3px}
+.sec.intro>h2 .pill{background:var(--sun-soft);color:#B07400}
+.sec.concept>h2 .pill{background:var(--brand-soft);color:var(--brand)}
+.sec.example{border-top:5px solid var(--violet)}
+.sec.example>h2 .pill{background:var(--violet-soft);color:var(--violet)}
+.sec.exercise{border-top:5px solid var(--mint)}
+.sec.exercise>h2 .pill{background:var(--mint-soft);color:var(--mint)}
+.sec.summary>h2 .pill{background:var(--sky-soft);color:var(--sky)}
+h3{font-size:19px;margin:28px 0 10px;scroll-margin-top:80px}
+h3.practice{display:flex;align-items:center;gap:10px;margin:30px -30px 14px;padding:12px 30px;background:linear-gradient(90deg,var(--mint-soft),transparent);color:#087F5B;font-size:17px}
+p{margin:.7em 0}
+ul,ol{padding-left:1.4em}li{margin:.3em 0}
+hr{display:none}
+strong{font-weight:700}
+.tw{max-width:100%;overflow-x:auto;margin:14px 0}
+table{border-collapse:separate;border-spacing:0;font-size:15.5px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th{background:#F1F4FA;font-weight:700;text-align:left}
+td,th{padding:9px 14px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+.katex{font-size:1.08em}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:6px 0;margin:.8em 0}
+main img{display:block;width:100%;max-width:440px;height:auto;margin:14px auto;border-radius:12px;border:1px solid var(--line)}
+/* 상자 */
+.box{border-radius:14px;padding:14px 18px 12px;margin:16px 0;border:1px solid}
+.box>.lab{display:flex;align-items:center;gap:7px;font-weight:800;font-size:14.5px;margin-bottom:4px}
+.box>.lab i{font-style:normal}
+.box p:first-of-type{margin-top:.2em}
+.box p:last-child{margin-bottom:.2em}
+.box ul{margin:.3em 0}
+.box.problem{background:#fff;border:2px solid var(--violet);font-size:17px;padding:16px 20px}
+.box.problem>.lab{color:var(--violet)}
+.box.guide{background:var(--sun-soft);border-color:#FFE066}
+.box.guide>.lab{color:#B07400}
+.box.key{background:var(--brand-soft);border-color:#BAC8FF}
+.box.key>.lab{color:var(--brand)}
+.box.warn{background:var(--coral-soft);border-color:#FFC9C9}
+.box.warn>.lab{color:var(--coral)}
+.box.why{background:var(--violet-soft);border-color:#D0BFFF}
+.box.why>.lab{color:var(--violet)}
+.box.note{background:var(--sky-soft);border-color:#A5D8FF}
+.box.note>.lab{color:var(--sky)}
+.box.remember{background:var(--mint-soft);border-color:#96F2D7}
+.box.remember>.lab{color:#087F5B}
+.box.check{background:#fff;border:2px dashed #96F2D7}
+.box.check>.lab{color:#087F5B}
+blockquote{margin:14px 0;padding:6px 16px;border-left:4px solid var(--line);color:var(--soft)}
+/* 풀이 */
+.soltitle{display:inline-block;margin-top:16px;font-weight:800;color:var(--violet);font-size:15px}
+ol.steps{list-style:none;padding:0;counter-reset:st;margin:8px 0 0}
+ol.steps>li{counter-increment:st;position:relative;padding:8px 0 8px 46px;margin:0;border-left:2px solid var(--violet-soft);margin-left:14px;padding-left:30px}
+ol.steps>li:before{content:counter(st);position:absolute;left:-15px;top:8px;width:28px;height:28px;border-radius:50%;background:var(--violet);color:#fff;font-weight:800;font-size:13.5px;display:grid;place-items:center}
+ol.steps>li ul{margin:.2em 0}
+.answer{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px;background:linear-gradient(90deg,var(--mint-soft),#fff);border-radius:12px;padding:10px 16px;margin:16px 0 6px;font-weight:500}
+.answer>strong:first-child{background:var(--mint);color:#fff;border-radius:8px;padding:1px 10px;font-size:14px}
+.alt{font-weight:800;color:var(--violet)}
+/* 연습 */
+.drill{display:flex;gap:12px;align-items:flex-start;margin:20px 0 8px;font-size:16.5px}
+.drill>.num{flex:none;font-weight:800;font-size:14px;color:#087F5B;background:var(--mint-soft);border-radius:9px;padding:2px 9px;margin-top:3px}
+.drill>.q{flex:1;min-width:0}
+.drill>.q p{margin:0}
+details{margin:8px 0 8px;border-radius:12px;background:#FAFBFD;border:1px solid var(--line)}
+details>summary{cursor:pointer;list-style:none;padding:9px 14px;font-weight:700;font-size:14.5px;display:flex;align-items:center;gap:8px;user-select:none}
+details>summary::-webkit-details-marker{display:none}
+details>summary:after{content:"▸";margin-left:auto;color:var(--faint);transition:transform .2s}
+details[open]>summary:after{transform:rotate(90deg)}
+details.hint>summary{color:#B07400}
+details.ans>summary{color:#087F5B}
+details>.body{padding:2px 18px 10px}
+details[open]{background:#fff;box-shadow:var(--shadow)}
+.drill+details,.drill+details+details{margin-left:46px}
+/* 이전/다음 */
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}
+.pn a{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 20px;text-decoration:none;color:var(--ink)}
+.pn a small{display:block;color:var(--faint);font-size:13px}
+.pn a b{font-size:17px}
+.pn a.next{text-align:right;grid-column:2}
+.totop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:18px;box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
+.totop.show{opacity:1;pointer-events:auto}
+.err{color:var(--coral);padding:40px 0}
+footer{text-align:center;color:var(--faint);font-size:13px;padding:10px 20px 40px}
+@media (max-width:900px){
+  .page{grid-template-columns:minmax(0,1fr);gap:0;padding:0 10px 60px}
+  .top .in{padding:10px 14px}
+  ol.steps>li{padding-left:24px}
+  .home{padding:0 14px 60px}
+  .toc{position:fixed;top:56px;left:0;right:0;max-height:70vh;background:#fff;z-index:15;box-shadow:0 10px 30px rgba(0,0,0,.12);padding:14px 12px;display:none}
+  .toc.open{display:block}
+  .tocbtn{display:inline-block;white-space:nowrap;flex:none;margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;font-size:13px;color:var(--ink)}
+  .top .gh{display:none}
+  .how{grid-template-columns:repeat(2,minmax(0,1fr))}
+  section.sec{padding:20px 18px 18px;font-size:16px}
+  .chero .band,.goals{padding-left:20px;padding-right:20px}
+  h3.practice{margin-left:-18px;margin-right:-18px;padding-left:18px}
+  .drill+details,.drill+details+details{margin-left:0}
+}
 </style>
 </head>
 <body>
-<header><div><a href="./">math-arena</a><span class="path" id="path"></span><a class="src" id="src" href="https://github.com/linguawalk/math-arena">GitHub에서 보기</a></div></header>
-<main id="doc"><p>불러오는 중…</p></main>
+<div class="top"><div class="in">
+  <a class="logo" href="./"><i>∑</i>math-arena</a>
+  <span class="crumb" id="crumb"></span>
+  <button class="tocbtn" id="tocbtn" hidden>목차</button>
+  <a class="gh" id="gh" href="https://github.com/linguawalk/math-arena">GitHub</a>
+</div><div class="bar" id="bar"></div></div>
+<div id="app"><p class="err" style="text-align:center">불러오는 중…</p></div>
+<button class="totop" id="totop" aria-label="맨 위로">↑</button>
 <script src="assets/marked.umd.js"></script>
 <script src="assets/katex/katex.min.js"></script>
 <script>
-// md 원본을 읽어 화면에 그리는 뷰어. 원본은 저장소의 .md 파일.
-(async () => {
-  const doc = document.getElementById("doc");
-  const p = new URLSearchParams(location.search).get("p") || "README.md";
-  if (!/^[^.\/][^:]*\.md$/.test(p) || p.includes("..")) { doc.innerHTML = "<p class='err'>잘못된 경로입니다.</p>"; return; }
-  const base = p.includes("/") ? p.slice(0, p.lastIndexOf("/") + 1) : "";
-  document.getElementById("path").textContent = p === "README.md" ? "" : decodeURI(p);
-  document.getElementById("src").href = "https://github.com/linguawalk/math-arena/blob/main/" + p;
+// math-arena 뷰어: 원본은 저장소의 .md 파일, 이 페이지는 그것을 읽어 학습용 화면으로 보여 준다.
+const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)) } catch { return null } },
+                set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} } };
+const app = $("#app");
 
-  let md;
-  try {
-    const r = await fetch(encodeURI(p), { cache: "no-cache" });
-    if (!r.ok) throw 0;
-    md = await r.text();
-  } catch { doc.innerHTML = "<p class='err'>문서를 찾을 수 없습니다.</p><p><a href='./'>목차로</a></p>"; return; }
+async function getCatalog() {
+  try { const r = await fetch("catalog.json", { cache: "no-cache" }); return await r.json(); } catch { return { courses: [] }; }
+}
+function flatChapters(cat) {
+  const out = [];
+  for (const c of cat.courses) for (const u of c.units) for (const ch of u.chapters) out.push({ ...ch, course: c, unit: u });
+  return out;
+}
 
-  // 1) 수식을 자리표시자로 빼 두기 (markdown 처리에서 보호)
+// ───────── 홈 ─────────
+function renderHome(cat) {
+  const seen = store.get("seen") || {};
+  let h = `<div class="hero"><div class="in">
+    <h1>처음 배우는 수학,<br>혼자서도 이해되게</h1>
+    <p>개념은 쉬운 예부터 차근차근, 예제는 '왜 그렇게 푸는지'까지. 다 읽었으면 비슷한 문제로 직접 풀어 보세요.</p>
+    <div class="chips"><span>중학 수학 1 개편 중</span><span>무료 · 회원가입 없음</span><span>모바일에서도 OK</span></div>
+  </div></div><div class="home">
+  <div class="how">
+    <div><em>📖</em><b>개념 익히기</b><small>쉬운 예로 시작해서 규칙을 찾아요</small></div>
+    <div><em>✅</em><b>확인 문제</b><small>개념마다 바로 확인해요</small></div>
+    <div><em>🧭</em><b>예제 풀이</b><small>생각 길잡이와 단계별 풀이</small></div>
+    <div><em>✏️</em><b>직접 풀기</b><small>힌트와 정답은 눌러야 보여요</small></div>
+  </div>`;
+  for (const c of cat.courses) {
+    h += `<section class="course" style="--c:${c.color}"><header><h2>${c.name}</h2><span>${c.level}</span></header>`;
+    if (!c.units.length) { h += `<div class="soon">준비 중이에요. 중학 수학 1을 마친 뒤 차례로 올라옵니다.</div></section>`; continue; }
+    for (const u of c.units) {
+      h += `<div class="unit">${u.name}</div><div class="grid">`;
+      for (const ch of u.chapters) {
+        h += `<a class="ch" href="?p=${encodeURI(ch.path)}"><span class="no">${ch.no}</span><b>${ch.title}</b><small>${ch.desc}</small>
+          ${ch.v >= 2 ? '<span class="tag new">새 단장</span>' : '<span class="tag">개편 예정</span>'}
+          ${seen[ch.path] ? '<span class="seen">✓ 학습함</span>' : ''}</a>`;
+      }
+      h += `</div>`;
+    }
+    h += `</section>`;
+  }
+  h += `</div><footer>math-arena.org · 내용의 원본은 <a href="https://github.com/linguawalk/math-arena">GitHub</a>의 md 파일입니다.</footer>`;
+  app.innerHTML = h;
+}
+
+// ───────── md → HTML ─────────
+function mdToHtml(md) {
   const math = [];
   const keep = (tex, display) => `@@MATH${math.push({ tex, display }) - 1}@@`;
   md = md.replace(/^([ \t]*)```math\n([\s\S]*?)\n[ \t]*```/gm, (_, ind, tex) => ind + keep(tex.replace(new RegExp("^" + ind, "gm"), ""), true));
   md = md.replace(/\$\$([\s\S]+?)\$\$/g, (_, t) => keep(t, true));
   md = md.replace(/\$([^$\n]+?)\$/g, (_, t) => keep(t, false));
-
-  // 2) markdown → HTML (제목에 GitHub식 앵커)
-  const slug = s => s.toLowerCase().replace(/<[^>]+>/g, "").replace(/@@MATH\d+@@/g, "").trim()
-    .replace(/[^\p{L}\p{N}\s-]/gu, "").replace(/\s/g, "-");
+  const slug = s => s.toLowerCase().replace(/<[^>]+>/g, "").replace(/@@MATH\d+@@/g, "").trim().replace(/[^\p{L}\p{N}\s-]/gu, "").replace(/\s/g, "-");
   const seen = {};
-  marked.use({ gfm: true, renderer: {
-    heading({ tokens, depth }) {
-      const text = this.parser.parseInline(tokens);
-      let id = slug(text); if (seen[id] !== undefined) id += "-" + (++seen[id]); else seen[id] = 0;
-      return `<h${depth} id="${id}">${text}</h${depth}>\n`;
-    }
-  }});
-  let html = marked.parse(md);
-
-  // 3) 수식 렌더링
-  html = html.replace(/@@MATH(\d+)@@/g, (_, i) => {
+  marked.use({ gfm: true, renderer: { heading({ tokens, depth }) {
+    const text = this.parser.parseInline(tokens);
+    let id = slug(text); if (seen[id] !== undefined) id += "-" + (++seen[id]); else seen[id] = 0;
+    return `<h${depth} id="${id}">${text}</h${depth}>\n`;
+  } } });
+  return marked.parse(md).replace(/@@MATH(\d+)@@/g, (_, i) => {
     const m = math[+i];
     try { return katex.renderToString(m.tex, { displayMode: m.display, throwOnError: false, strict: false }); }
     catch { return `<code>${m.tex}</code>`; }
   });
-  doc.innerHTML = html;
+}
 
-  // 4) 링크: .md → 뷰어 주소로
-  doc.querySelectorAll("a[href]").forEach(a => {
-    const h = a.getAttribute("href");
+const BOX = {
+  "문제": ["problem", "📝"], "생각 길잡이": ["guide", "🧭"], "핵심": ["key", "💡"], "정석": ["key", "💡"],
+  "조심": ["warn", "⚠️"], "주의": ["warn", "⚠️"], "왜 그럴까?": ["why", "🤔"], "알아 두기": ["note", "📎"],
+  "참고": ["note", "📎"], "기억해요": ["remember", "🔖"], "확인 문제": ["check", "✅"]
+};
+const SEC = [[/^시작하며/, "intro", "시작"], [/^개념\s*(\d+)\./, "concept", "개념"], [/^(필수\s*)?예제\s*(\d+)\./, "example", "예제"],
+             [/^연습문제/, "exercise", "연습"], [/^한눈에 정리/, "summary", "정리"], [/^개념 해설/, "concept", "개념"]];
+const ICON = { intro: "🚀", concept: "📖", example: "🧭", exercise: "🏋️", summary: "🗂️" };
+
+// ───────── 단원 페이지 ─────────
+async function renderChapter(p, cat) {
+  const base = p.includes("/") ? p.slice(0, p.lastIndexOf("/") + 1) : "";
+  let md;
+  try { const r = await fetch(encodeURI(p), { cache: "no-cache" }); if (!r.ok) throw 0; md = await r.text(); }
+  catch { app.innerHTML = "<p class='err' style='text-align:center'>문서를 찾을 수 없습니다. <a href='./'>처음으로</a></p>"; return; }
+  const all = flatChapters(cat), idx = all.findIndex(c => c.path === p), me = all[idx];
+  $("#gh").href = "https://github.com/linguawalk/math-arena/blob/main/" + p;
+  $("#crumb").textContent = me ? `${me.course.name} › ${me.unit.name}` : decodeURI(p);
+
+  const tmp = document.createElement("div");
+  tmp.innerHTML = mdToHtml(md);
+  // 링크와 그림 경로
+  $$("a[href]", tmp).forEach(a => { const h = a.getAttribute("href");
     if (/^(https?:|#|mailto:)/.test(h) || !/\.md(#.*)?$/.test(h)) return;
-    const [file, hash] = h.split("#");
-    a.href = "?p=" + base + decodeURI(file) + (hash ? "#" + hash : "");
+    const [f, hash] = h.split("#"); a.href = "?p=" + base + decodeURI(f) + (hash ? "#" + hash : ""); });
+  $$("img[src]", tmp).forEach(img => { const s = img.getAttribute("src"); if (!/^(https?:|data:|\/)/.test(s)) img.src = base + s; img.loading = "lazy"; });
+
+  // 상자: > **라벨** …
+  $$("blockquote", tmp).forEach(bq => {
+    const first = bq.firstElementChild, st = first && first.firstElementChild;
+    const label = st && st.tagName === "STRONG" && first.firstChild === st ? st.textContent.trim() : null;
+    if (label === "이 단원에서 배워요") { bq.classList.add("goals-src"); return; }
+    if (!label || !BOX[label]) return;
+    const [cls, ic] = BOX[label];
+    st.remove(); if (first.firstChild && first.firstChild.nodeType === 3) first.firstChild.textContent = first.firstChild.textContent.replace(/^\s+/, "");
+    if (first.tagName === "P" && !first.textContent.trim() && !first.querySelector(".katex")) first.remove();
+    const box = document.createElement("div"); box.className = "box " + cls;
+    box.innerHTML = `<div class="lab"><i>${ic}</i>${label}</div>`;
+    while (bq.firstChild) box.appendChild(bq.firstChild);
+    bq.replaceWith(box);
   });
-  // 5) 그림: md 파일 기준 상대 경로 → 사이트 기준 경로
-  doc.querySelectorAll("img[src]").forEach(img => {
-    const s = img.getAttribute("src");
-    if (!/^(https?:|data:|\/)/.test(s)) img.src = base + s;
-    img.loading = "lazy";
+  // 풀이·답·연습문제 번호
+  $$("p", tmp).forEach(pp => {
+    const st = pp.firstElementChild;
+    if (!st || st.tagName !== "STRONG" || pp.firstChild !== st) return;
+    const t = st.textContent.trim();
+    if (t === "풀이" && pp.textContent.trim() === "풀이") { pp.className = "soltitle"; pp.textContent = "✍️ 풀이"; const ol = pp.nextElementSibling; if (ol && ol.tagName === "OL") ol.classList.add("steps"); }
+    else if (t === "다른 풀이") st.className = "alt";
+    else if (t === "답") pp.className = "answer";
+    else if (/^\d+(-\d+)?\.$/.test(t) && !pp.closest("details")) {
+      const d = document.createElement("div"); d.className = "drill";
+      st.remove(); d.innerHTML = `<span class="num">${t.replace(/\.$/, "")}</span>`;
+      const q = document.createElement("div"); q.className = "q"; pp.replaceWith(d); q.appendChild(pp); d.appendChild(q);
+    }
+  });
+  $$("table", tmp).forEach(t => { const w = document.createElement("div"); w.className = "tw"; t.replaceWith(w); w.appendChild(t); });
+  $$("details", tmp).forEach(d => {
+    const s = d.querySelector("summary"), t = s ? s.textContent.trim() : "";
+    d.classList.add(/힌트/.test(t) ? "hint" : "ans");
+    if (s) s.innerHTML = (/힌트/.test(t) ? "💡 " : "🔑 ") + t;
+    const body = document.createElement("div"); body.className = "body";
+    [...d.childNodes].filter(n => n !== s).forEach(n => body.appendChild(n)); d.appendChild(body);
+    $$("ol", body).forEach(ol => ol.classList.add("steps"));
   });
 
-  const h1 = doc.querySelector("h1");
-  if (h1 && p !== "README.md") document.title = h1.textContent + " · math-arena";
+  // 머리말(h1 + 배울 내용)
+  const h1 = $("h1", tmp), goals = $(".goals-src", tmp);
+  const m = h1 ? h1.textContent.match(/^(\d+)\.\s*(.*)$/) : null;
+  let head = `<div class="chero"><div class="band"><small>${me ? me.course.name + " · " + me.unit.name : ""}</small>
+    <h1>${m ? `<span>${m[1]}</span>${m[2]}` : (h1 ? h1.innerHTML : "")}</h1></div>`;
+  if (goals) { const ul = goals.querySelector("ul"); head += `<div class="goals"><h4>🎯 이 단원에서 배워요</h4>${ul ? ul.outerHTML : ""}</div>`; goals.remove(); }
+  head += `</div>`;
+  if (h1) h1.remove();
+
+  // h2 기준으로 구역 나누기
+  const secs = []; let cur = null;
+  const pre = document.createElement("div");
+  [...tmp.childNodes].forEach(n => {
+    if (n.nodeType === 1 && n.tagName === "H2") {
+      const t = n.textContent.trim(); let kind = "plain", pill = "";
+      for (const [re, k, lab] of SEC) { const mm = t.match(re); if (mm) { kind = k; const num = mm[2] || (mm[1] && /^\d+$/.test(mm[1]) ? mm[1] : ""); pill = lab + (num ? " " + num : ""); break; } }
+      cur = document.createElement("section"); cur.className = "sec " + kind; secs.push({ el: cur, h: n, kind, t });
+      const title = t.replace(/^(필수\s*)?예제\s*\d+\.\s*|^개념\s*\d+\.\s*/, "");
+      n.innerHTML = (pill ? `<span class="pill">${pill}</span>` : "") + `<span>${n.innerHTML.replace(/^(필수\s*)?예제\s*\d+\.\s*|^개념\s*\d+\.\s*/, "")}</span>`;
+      n.dataset.short = title; cur.appendChild(n);
+    } else (cur || pre).appendChild(n);
+  });
+  secs.forEach(s => $$("h3", s.el).forEach(h => { if (/비슷한 유형/.test(h.textContent)) { h.classList.add("practice"); h.innerHTML = "✏️ 직접 풀어 보기 <small style='font-weight:500;opacity:.8'>· 비슷한 유형</small>"; } }));
+
+  // 목차
+  let toc = `<b>이 단원의 차례</b>`, lastKind = "";
+  const grpName = { concept: "개념", example: "예제", exercise: "마무리", summary: "마무리", intro: "" };
+  secs.forEach(s => {
+    if (grpName[s.kind] && grpName[s.kind] !== grpName[lastKind]) toc += `<div class="grp">${grpName[s.kind]}</div>`;
+    lastKind = s.kind;
+    toc += `<a href="#${s.h.id}" data-id="${s.h.id}"><i>${ICON[s.kind] || "•"}</i><span>${s.h.dataset.short}</span></a>`;
+  });
+
+  let nav = `<div class="pn">`;
+  const prev = me && all[idx - 1], next = me && all[idx + 1];
+  if (prev && prev.course === me.course) nav += `<a href="?p=${encodeURI(prev.path)}"><small>← 이전 단원</small><b>${prev.no}. ${prev.title}</b></a>`;
+  if (next && next.course === me.course) nav += `<a class="next" href="?p=${encodeURI(next.path)}"><small>다음 단원 →</small><b>${next.no}. ${next.title}</b></a>`;
+  nav += `</div>`;
+
+  app.innerHTML = `<div class="page"><nav class="toc" id="toc">${toc}</nav><main id="main">${head}</main></div>`;
+  const main = $("#main");
+  if (pre.textContent.trim()) { const s = document.createElement("section"); s.className = "sec"; s.appendChild(pre); main.appendChild(s); }
+  secs.forEach(s => main.appendChild(s.el));
+  main.insertAdjacentHTML("beforeend", (me ? nav : "") + `<footer>틀린 곳을 발견하면 <a href="https://github.com/linguawalk/math-arena/issues">알려 주세요</a>.</footer>`);
+  document.title = (h1 ? h1.textContent : "math-arena") + " · math-arena";
+
+  // 학습 기록, 목차 강조, 진행 막대
+  const seen = store.get("seen") || {}; seen[p] = Date.now(); store.set("seen", seen);
+  const links = $$("#toc a"), tb = $("#tocbtn"); tb.hidden = false;
+  tb.onclick = () => $("#toc").classList.toggle("open");
+  links.forEach(a => a.addEventListener("click", () => $("#toc").classList.remove("open")));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) {
+    links.forEach(a => a.classList.toggle("on", a.dataset.id === e.target.querySelector("h2").id)); } }), { rootMargin: "-40% 0px -55% 0px" });
+  secs.forEach(s => io.observe(s.el));
   if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
+}
+
+window.addEventListener("scroll", () => {
+  const h = document.documentElement, r = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight);
+  $("#bar").style.width = (r * 100).toFixed(1) + "%"; $("#totop").classList.toggle("show", h.scrollTop > 600);
+}, { passive: true });
+$("#totop").onclick = () => scrollTo({ top: 0 });
+
+(async () => {
+  const cat = await getCatalog();
+  const p = new URLSearchParams(location.search).get("p");
+  if (!p) return renderHome(cat);
+  if (!/^[^.\/][^:]*\.md$/.test(p) || p.includes("..")) { app.innerHTML = "<p class='err'>잘못된 경로입니다.</p>"; return; }
+  renderChapter(p, cat);
 })();
 </script>
 </body>
