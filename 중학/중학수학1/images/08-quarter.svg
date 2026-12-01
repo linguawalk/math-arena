@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" font-family="sans-serif" font-size="15">
+<rect width="260" height="240" fill="#fff"/>
+<path d="M40,40 L200,40 L200,200 A160,160 0 0 0 40,40 Z" fill="#90caf9" stroke="none"/>
+<rect x="40" y="40" width="160" height="160" fill="none" stroke="#333" stroke-width="1.8"/>
+<path d="M200,200 A160,160 0 0 0 40,40" fill="none" stroke="#1565c0" stroke-width="2"/>
+<g fill="#222"><text x="22" y="40">A</text><text x="22" y="214">B</text><text x="206" y="214">C</text><text x="206" y="40">D</text>
+<text x="112" y="222">4 cm</text></g>
+</svg>

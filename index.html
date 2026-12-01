@@ -28,6 +28,7 @@ blockquote ul{padding-left:1.2em;margin:.3em 0}
 li{margin:.25em 0}
 details{border:1px solid var(--line);border-radius:8px;padding:.3em .9em;margin:.4em 0 1.2em;background:var(--box)}
 details[open]{background:#fff}
+#doc img{display:block;width:100%;max-width:440px;height:auto;margin:.6em auto 1em;border:1px solid var(--line);border-radius:6px}
 summary{cursor:pointer;color:var(--blue);font-size:.95em;padding:.2em 0}
 code{background:var(--box);padding:.15em .35em;border-radius:5px;font-size:.88em}
 table{border-collapse:collapse}td,th{border:1px solid var(--line);padding:6px 12px}
@@ -92,6 +93,12 @@ table{border-collapse:collapse}td,th{border:1px solid var(--line);padding:6px 12
     if (/^(https?:|#|mailto:)/.test(h) || !/\.md(#.*)?$/.test(h)) return;
     const [file, hash] = h.split("#");
     a.href = "?p=" + base + decodeURI(file) + (hash ? "#" + hash : "");
+  });
+  // 5) 그림: md 파일 기준 상대 경로 → 사이트 기준 경로
+  doc.querySelectorAll("img[src]").forEach(img => {
+    const s = img.getAttribute("src");
+    if (!/^(https?:|data:|\/)/.test(s)) img.src = base + s;
+    img.loading = "lazy";
   });
 
   const h1 = doc.querySelector("h1");

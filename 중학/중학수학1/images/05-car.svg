@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" font-family="sans-serif" font-size="12">
+<rect width="420" height="260" fill="#fff"/>
+<g stroke="#ddd">
+<line x1="50" y1="180" x2="410" y2="180"/><line x1="50" y1="140" x2="410" y2="140"/><line x1="50" y1="100" x2="410" y2="100"/><line x1="50" y1="60" x2="410" y2="60"/>
+<line x1="130" y1="30" x2="130" y2="220"/><line x1="210" y1="30" x2="210" y2="220"/><line x1="290" y1="30" x2="290" y2="220"/><line x1="370" y1="30" x2="370" y2="220"/>
+</g>
+<g stroke="#333" stroke-width="1.5"><line x1="50" y1="220" x2="410" y2="220"/><line x1="50" y1="220" x2="50" y2="25"/></g>
+<polyline points="50,220 210,92 250,92 330,60" fill="none" stroke="#c62828" stroke-width="3"/>
+<g fill="#c62828"><circle cx="210" cy="92" r="3.5"/><circle cx="250" cy="92" r="3.5"/><circle cx="330" cy="60" r="3.5"/></g>
+<g fill="#333" text-anchor="middle">
+<text x="50" y="236">0</text><text x="130" y="236">1</text><text x="210" y="236">2</text><text x="290" y="236">3</text><text x="370" y="236">4</text>
+<text x="250" y="236">2.5</text>
+<text x="400" y="252">x (시간)</text>
+</g>
+<g fill="#333" text-anchor="end">
+<text x="44" y="184">40</text><text x="44" y="144">80</text><text x="44" y="104">120</text><text x="44" y="64">160</text>
+<text x="74" y="20" text-anchor="middle">y (km)</text>
+</g>
+<text x="210" y="84" fill="#c62828" text-anchor="middle">(2, 128)</text>
+<text x="335" y="52" fill="#c62828" text-anchor="middle">(3.5, 160)</text>
+</svg>

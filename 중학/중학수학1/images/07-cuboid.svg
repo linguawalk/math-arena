@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" font-family="sans-serif" font-size="15">
+<rect width="400" height="240" fill="#fff"/>
+<g stroke="#333" stroke-width="1.8" fill="none">
+<line x1="80" y1="80" x2="80" y2="200"/><line x1="80" y1="200" x2="260" y2="200"/><line x1="260" y1="200" x2="260" y2="80"/>
+<line x1="80" y1="80" x2="150" y2="35"/><line x1="150" y1="35" x2="330" y2="35"/><line x1="260" y1="80" x2="330" y2="35"/>
+<line x1="330" y1="35" x2="330" y2="155"/><line x1="260" y1="200" x2="330" y2="155"/>
+</g>
+<g stroke="#888" stroke-width="1.5" stroke-dasharray="6 5">
+<line x1="150" y1="35" x2="150" y2="155"/><line x1="150" y1="155" x2="80" y2="200"/><line x1="150" y1="155" x2="330" y2="155"/>
+</g>
+<line x1="80" y1="80" x2="260" y2="80" stroke="#c62828" stroke-width="3.5"/>
+<g fill="#222">
+<text x="62" y="80">A</text><text x="266" y="96">B</text><text x="338" y="35">C</text><text x="138" y="28">D</text>
+<text x="62" y="212">E</text><text x="266" y="216">F</text><text x="338" y="160">G</text><text x="156" y="150">H</text>
+</g>
+</svg>

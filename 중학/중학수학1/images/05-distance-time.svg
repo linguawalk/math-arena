@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" font-family="sans-serif" font-size="12">
+<rect width="420" height="260" fill="#fff"/>
+<g stroke="#ddd">
+<line x1="50" y1="30" x2="50" y2="220"/>
+<line x1="50" y1="60" x2="410" y2="60"/><line x1="50" y1="100" x2="410" y2="100"/><line x1="50" y1="140" x2="410" y2="140"/><line x1="50" y1="180" x2="410" y2="180"/>
+<line x1="120" y1="30" x2="120" y2="220"/><line x1="190" y1="30" x2="190" y2="220"/><line x1="260" y1="30" x2="260" y2="220"/><line x1="330" y1="30" x2="330" y2="220"/><line x1="400" y1="30" x2="400" y2="220"/>
+</g>
+<g stroke="#333" stroke-width="1.5"><line x1="50" y1="220" x2="410" y2="220"/><line x1="50" y1="220" x2="50" y2="25"/></g>
+<polyline points="50,220 120,60 225,60 365,220" fill="none" stroke="#1565c0" stroke-width="3"/>
+<g fill="#333" text-anchor="middle">
+<text x="50" y="236">0</text><text x="120" y="236">10</text><text x="190" y="236">20</text><text x="260" y="236">30</text><text x="330" y="236">40</text><text x="400" y="236">50</text>
+<text x="400" y="252">x (분)</text>
+</g>
+<g fill="#333" text-anchor="end">
+<text x="44" y="184">200</text><text x="44" y="144">400</text><text x="44" y="104">600</text><text x="44" y="64">800</text>
+<text x="70" y="20" text-anchor="middle">y (m)</text>
+</g>
+<g fill="#1565c0"><circle cx="120" cy="60" r="3.5"/><circle cx="225" cy="60" r="3.5"/><circle cx="365" cy="220" r="3.5"/></g>
+<text x="225" y="50" fill="#1565c0" text-anchor="middle">(25, 800)</text>
+<text x="365" y="210" fill="#1565c0" text-anchor="middle">45</text>
+</svg>
