@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250" font-family="sans-serif" font-size="15">
+<rect width="300" height="250" fill="#fff"/>
+<line x1="110.7" y1="216.0" x2="110.7" y2="43.3" stroke="#555" stroke-width="1.6" stroke-dasharray="7,4" stroke-linecap="round"/>
+<text x="110.7" y="39.0" text-anchor="middle" fill="#555" font-size="12">회전축</text>
+<polygon points="110.7,191.3 184.7,191.3 184.7,67.9 110.7,67.9" fill="#e3f2fd" stroke="#1565c0" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="147.7" y="213.3" text-anchor="middle" fill="#c62828" font-size="14">4 cm</text>
+<text x="189.3" y="134.6" text-anchor="start" fill="#c62828" font-size="14">9 cm</text>
+</svg>
