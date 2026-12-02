@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="sans-serif" font-size="15">
+<rect width="360" height="240" fill="#fff"/>
+<polygon points="34.0,67.4 34.0,172.6 326.0,172.6 326.0,67.4" fill="none" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<line x1="34.0" y1="67.4" x2="326.0" y2="172.6" stroke="#1565c0" stroke-width="2" stroke-dasharray="6,4" stroke-linecap="round"/>
+<polyline points="34.0,162.6 44.0,162.6 44.0,172.6" fill="none" stroke="#333" stroke-width="1.3"/>
+<text x="20.8" y="67.7" text-anchor="middle" fill="#222" font-size="15">A</text>
+<circle cx="34.0" cy="67.4" r="2" fill="#222"/>
+<text x="20.8" y="182.3" text-anchor="middle" fill="#222" font-size="15">B</text>
+<circle cx="34.0" cy="172.6" r="2" fill="#222"/>
+<text x="339.2" y="182.3" text-anchor="middle" fill="#222" font-size="15">C</text>
+<circle cx="326.0" cy="172.6" r="2" fill="#222"/>
+<text x="339.2" y="67.7" text-anchor="middle" fill="#222" font-size="15">D</text>
+<circle cx="326.0" cy="67.4" r="2" fill="#222"/>
+<text x="180.0" y="191.6" text-anchor="middle" fill="#c62828" font-size="13">120 cm</text>
+<text x="20.0" y="125.0" text-anchor="middle" fill="#c62828" font-size="13">?</text>
+<text x="215.0" y="80.3" text-anchor="middle" fill="#1565c0" font-size="13">122 cm</text>
+</svg>

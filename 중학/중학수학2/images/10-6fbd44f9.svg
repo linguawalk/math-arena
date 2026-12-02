@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" font-family="sans-serif" font-size="15">
+<rect width="380" height="300" fill="#fff"/>
+<line x1="34.0" y1="180.4" x2="346.0" y2="180.4" stroke="#555" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="311.6" y1="195.5" x2="311.6" y2="104.5" stroke="#555" stroke-width="1.5" stroke-linecap="round"/>
+<text x="346.0" y="185.4" text-anchor="middle" fill="#333" font-size="1"></text>
+<text x="354.5" y="193.9" text-anchor="middle" fill="#222" font-size="15" font-style="italic">x</text>
+<text x="322.9" y="105.4" text-anchor="middle" fill="#222" font-size="15" font-style="italic">y</text>
+<text x="302.4" y="194.6" text-anchor="middle" fill="#222" font-size="15">O</text>
+<line x1="315.8" y1="186.7" x2="64.2" y2="186.7" stroke="#555" stroke-width="1.8" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="64.2" y1="186.7" x2="64.2" y2="113.3" stroke="#555" stroke-width="1.8" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="315.8" y1="186.7" x2="64.2" y2="113.3" stroke="#1565c0" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="315.8" cy="186.7" r="3.5" fill="#222"/>
+<circle cx="64.2" cy="113.3" r="3.5" fill="#222"/>
+<text x="189.3" y="155.0" text-anchor="middle" fill="#c62828" font-size="15">?</text>
+<text x="344.6" y="200.1" text-anchor="middle" fill="#222" font-size="13">A(2, -3)</text>
+<text x="35.4" y="109.9" text-anchor="middle" fill="#222" font-size="13">B(-118, 32)</text>
+</svg>
