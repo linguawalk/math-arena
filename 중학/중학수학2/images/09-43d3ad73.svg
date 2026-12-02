@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250" font-family="sans-serif" font-size="15">
+<rect width="380" height="250" fill="#fff"/>
+<polygon points="165.7,34.0 99.0,185.7 281.0,185.7" fill="none" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<line x1="165.7" y1="34.0" x2="190.0" y2="185.7" stroke="#1565c0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="181.9" cy="135.1" r="3" fill="#1565c0"/>
+<circle cx="190.0" cy="185.7" r="2.5" fill="#222"/>
+<text x="194.9" y="140.1" text-anchor="middle" fill="#1565c0" font-size="15">G</text>
+<text x="190.0" y="204.7" text-anchor="middle" fill="#222" font-size="15">D</text>
+<line x1="144.5" y1="190.7" x2="144.5" y2="180.7" stroke="#333" stroke-width="1.6"/>
+<line x1="235.5" y1="190.7" x2="235.5" y2="180.7" stroke="#333" stroke-width="1.6"/>
+<text x="163.6" y="25.2" text-anchor="middle" fill="#222" font-size="15">A</text>
+<circle cx="165.7" cy="34.0" r="2" fill="#222"/>
+<text x="87.2" y="198.1" text-anchor="middle" fill="#222" font-size="15">B</text>
+<circle cx="99.0" cy="185.7" r="2" fill="#222"/>
+<text x="293.4" y="197.1" text-anchor="middle" fill="#222" font-size="15">C</text>
+<circle cx="281.0" cy="185.7" r="2" fill="#222"/>
+<text x="190.0" y="221.0" text-anchor="middle" fill="#c62828" font-size="13">△ABC = 18 cm²</text>
+</svg>

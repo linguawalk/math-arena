@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" font-family="sans-serif" font-size="15">
+<rect width="440" height="210" fill="#fff"/>
+<polygon points="105.9,34.0 54.9,150.5 215.1,150.5" fill="#e3f2fd" stroke="#1565c0" stroke-width="2" stroke-linejoin="round"/>
+<text x="125.3" y="116.7" text-anchor="middle" fill="#333" font-size="13">144 cm²</text>
+<text x="125.3" y="181.0" text-anchor="middle" fill="#333" font-size="13">도형 A</text>
+<polygon points="294.0,53.4 251.6,150.5 385.1,150.5" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2" stroke-linejoin="round"/>
+<text x="310.2" y="123.1" text-anchor="middle" fill="#333" font-size="13">?</text>
+<text x="310.2" y="181.0" text-anchor="middle" fill="#333" font-size="13">도형 B</text>
+</svg>
