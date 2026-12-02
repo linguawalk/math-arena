@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" font-family="sans-serif" font-size="15">
+<rect width="300" height="260" fill="#fff"/>
+<polygon points="54.0,226.0 178.2,226.0 178.2,101.8 54.0,101.8" fill="#e3f2fd" stroke="#1565c0" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="178.2,226.0 246.0,226.0 246.0,101.8 178.2,101.8" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="54.0,101.8 178.2,101.8 178.2,34.0 54.0,34.0" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="178.2,101.8 246.0,101.8 246.0,34.0 178.2,34.0" fill="#fff8e1" stroke="#f9a825" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="116.1" y="168.9" text-anchor="middle" fill="#1565c0" font-size="18">a²</text>
+<text x="212.1" y="168.9" text-anchor="middle" fill="#2e7d32" font-size="15">ab</text>
+<text x="116.1" y="72.9" text-anchor="middle" fill="#2e7d32" font-size="15">ab</text>
+<text x="212.1" y="72.9" text-anchor="middle" fill="#f57f17" font-size="16">b²</text>
+<text x="116.1" y="251.0" text-anchor="middle" fill="#c62828" font-size="15">a</text>
+<text x="212.1" y="251.0" text-anchor="middle" fill="#c62828" font-size="15">b</text>
+<text x="254.0" y="168.9" text-anchor="start" fill="#c62828" font-size="15">a</text>
+<text x="254.0" y="72.9" text-anchor="start" fill="#c62828" font-size="15">b</text>
+</svg>
