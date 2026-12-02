@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" font-family="sans-serif" font-size="15">
+<rect width="420" height="240" fill="#fff"/>
+<g stroke="#333" stroke-width="1.8"><line x1="20" y1="40" x2="400" y2="40"/><line x1="20" y1="200" x2="400" y2="200"/></g>
+<polyline points="156,40 270,120 224,200" fill="none" stroke="#1565c0" stroke-width="2.5"/>
+<g fill="#222"><text x="404" y="45">l</text><text x="404" y="205">m</text></g>
+<path d="M193.7,40 A38,38 0 0 1 186.9,61.8" fill="none" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="211" y="62" fill="#2e7d32">x</text>
+<path d="M261.8,200 A38,38 0 0 0 242.8,167.1" fill="none" stroke="#c62828" stroke-width="1.5"/>
+<text x="275" y="175" fill="#c62828">60°</text>
+<path d="M245.4,102.8 A30,30 0 0 0 255.0,146.0" fill="none" stroke="#c62828" stroke-width="1.5"/>
+<text x="212" y="126" fill="#c62828" font-style="normal">95°</text>
+<text x="278" y="124" fill="#222">P</text></svg>
