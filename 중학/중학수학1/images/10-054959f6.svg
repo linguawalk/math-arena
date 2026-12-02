@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250" font-family="sans-serif" font-size="15">
+<rect width="380" height="250" fill="#fff"/>
+<line x1="146.4" y1="183.3" x2="233.6" y2="183.3" stroke="#eee" stroke-width="1" stroke-linecap="round"/>
+<line x1="146.4" y1="169.3" x2="233.6" y2="169.3" stroke="#eee" stroke-width="1" stroke-linecap="round"/>
+<line x1="146.4" y1="155.2" x2="233.6" y2="155.2" stroke="#eee" stroke-width="1" stroke-linecap="round"/>
+<line x1="146.4" y1="141.2" x2="233.6" y2="141.2" stroke="#eee" stroke-width="1" stroke-linecap="round"/>
+<line x1="146.4" y1="127.1" x2="233.6" y2="127.1" stroke="#eee" stroke-width="1" stroke-linecap="round"/>
+<line x1="146.4" y1="113.1" x2="233.6" y2="113.1" stroke="#eee" stroke-width="1" stroke-linecap="round"/>
+<line x1="146.4" y1="99.0" x2="233.6" y2="99.0" stroke="#eee" stroke-width="1" stroke-linecap="round"/>
+<line x1="146.4" y1="85.0" x2="233.6" y2="85.0" stroke="#eee" stroke-width="1" stroke-linecap="round"/>
+<line x1="146.4" y1="70.9" x2="233.6" y2="70.9" stroke="#eee" stroke-width="1" stroke-linecap="round"/>
+<line x1="146.4" y1="56.9" x2="233.6" y2="56.9" stroke="#eee" stroke-width="1" stroke-linecap="round"/>
+<line x1="146.4" y1="197.4" x2="236.4" y2="197.4" stroke="#444" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="146.4" y1="197.4" x2="146.4" y2="51.2" stroke="#444" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="160.5,197.4 174.5,197.4 174.5,127.1 160.5,127.1" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="167.5" y="120.1" text-anchor="middle" fill="#c62828" font-size="13">5</text>
+<polygon points="174.5,197.4 188.6,197.4 188.6,99.0 174.5,99.0" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="181.6" y="92.0" text-anchor="middle" fill="#c62828" font-size="13">7</text>
+<polygon points="188.6,197.4 202.6,197.4 202.6,70.9 188.6,70.9" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="195.6" y="63.9" text-anchor="middle" fill="#c62828" font-size="13">9</text>
+<polygon points="202.6,197.4 216.7,197.4 216.7,169.3 202.6,169.3" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="209.7" y="162.3" text-anchor="middle" fill="#c62828" font-size="13">2</text>
+<polygon points="216.7,197.4 230.7,197.4 230.7,169.3 216.7,169.3" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="223.7" y="162.3" text-anchor="middle" fill="#c62828" font-size="13">2</text>
+<text x="140.4" y="188.3" text-anchor="end" fill="#555" font-size="11">1</text>
+<text x="140.4" y="174.3" text-anchor="end" fill="#555" font-size="11">2</text>
+<text x="140.4" y="160.2" text-anchor="end" fill="#555" font-size="11">3</text>
+<text x="140.4" y="146.2" text-anchor="end" fill="#555" font-size="11">4</text>
+<text x="140.4" y="132.1" text-anchor="end" fill="#555" font-size="11">5</text>
+<text x="140.4" y="118.1" text-anchor="end" fill="#555" font-size="11">6</text>
+<text x="140.4" y="104.0" text-anchor="end" fill="#555" font-size="11">7</text>
+<text x="140.4" y="90.0" text-anchor="end" fill="#555" font-size="11">8</text>
+<text x="140.4" y="75.9" text-anchor="end" fill="#555" font-size="11">9</text>
+<text x="195.6" y="224.4" text-anchor="middle" fill="#555" font-size="12">계급의 크기: 4</text>
+<text x="146.4" y="48.2" text-anchor="middle" fill="#555" font-size="12">도수</text>
+</svg>
