@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 636 100" font-family="sans-serif" font-size="14">
+<rect width="636" height="100" fill="#fff"/>
+<rect x="15.0" y="34.0" width="78.0" height="44.0" rx="5" fill="#fff3e0" stroke="#e65100" stroke-width="1.8"/>
+<text x="54.0" y="61.6" text-anchor="middle" fill="#e65100" font-size="16">특정한 한 명</text>
+<text x="54.0" y="34.2" text-anchor="middle" fill="#777" font-size="12">1번째</text>
+<rect x="103.0" y="34.0" width="78.0" height="44.0" rx="5" fill="#fff" stroke="#e65100" stroke-width="1.8"/>
+<text x="142.0" y="61.6" text-anchor="middle" fill="#e65100" font-size="16">?</text>
+<text x="142.0" y="34.2" text-anchor="middle" fill="#777" font-size="12">2번째</text>
+<rect x="191.0" y="34.0" width="78.0" height="44.0" rx="5" fill="#fff" stroke="#e65100" stroke-width="1.8"/>
+<text x="230.0" y="61.6" text-anchor="middle" fill="#e65100" font-size="16">?</text>
+<text x="230.0" y="34.2" text-anchor="middle" fill="#777" font-size="12">3번째</text>
+<rect x="279.0" y="34.0" width="78.0" height="44.0" rx="5" fill="#fff" stroke="#e65100" stroke-width="1.8"/>
+<text x="318.0" y="61.6" text-anchor="middle" fill="#e65100" font-size="16">?</text>
+<text x="318.0" y="34.2" text-anchor="middle" fill="#777" font-size="12">4번째</text>
+<rect x="367.0" y="34.0" width="78.0" height="44.0" rx="5" fill="#fff" stroke="#e65100" stroke-width="1.8"/>
+<text x="406.0" y="61.6" text-anchor="middle" fill="#e65100" font-size="16">?</text>
+<text x="406.0" y="34.2" text-anchor="middle" fill="#777" font-size="12">5번째</text>
+<rect x="455.0" y="34.0" width="78.0" height="44.0" rx="5" fill="#fff" stroke="#e65100" stroke-width="1.8"/>
+<text x="494.0" y="61.6" text-anchor="middle" fill="#e65100" font-size="16">?</text>
+<text x="494.0" y="34.2" text-anchor="middle" fill="#777" font-size="12">6번째</text>
+<rect x="543.0" y="34.0" width="78.0" height="44.0" rx="5" fill="#fff" stroke="#e65100" stroke-width="1.8"/>
+<text x="582.0" y="61.6" text-anchor="middle" fill="#e65100" font-size="16">?</text>
+<text x="582.0" y="34.2" text-anchor="middle" fill="#777" font-size="12">7번째</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 150" font-family="sans-serif" font-size="14">
+<rect width="380" height="150" fill="#fff"/>
+<circle cx="40.0" cy="75.0" r="14" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.4"/>
+<text x="40.0" y="79.9" text-anchor="middle" fill="#1565c0" font-size="14" font-weight="bold">A</text>
+<circle cx="340.0" cy="75.0" r="14" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.4"/>
+<text x="340.0" y="79.9" text-anchor="middle" fill="#1565c0" font-size="14" font-weight="bold">B</text>
+<path d="M54 75 Q190 20 326 75" fill="none" stroke="#1565c0" stroke-width="2.2"/>
+<text x="190.0" y="30.2" text-anchor="middle" fill="#1565c0" font-size="12">기차 3 가지</text>
+<path d="M54 75 Q190 75 326 75" fill="none" stroke="#2e7d32" stroke-width="2.2"/>
+<text x="190.0" y="69.2" text-anchor="middle" fill="#2e7d32" font-size="12">버스 3 가지</text>
+<path d="M54 75 Q190 110 326 75" fill="none" stroke="#e65100" stroke-width="2.2"/>
+<text x="190.0" y="136.2" text-anchor="middle" fill="#e65100" font-size="12">비행기 7 가지</text>
+</svg>

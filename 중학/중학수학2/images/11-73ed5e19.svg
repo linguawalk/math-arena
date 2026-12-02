@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 168" font-family="sans-serif" font-size="14">
+<rect width="240" height="168" fill="#fff"/>
+<text x="120.0" y="18.2" text-anchor="middle" fill="#777" font-size="12">숫자 카드</text>
+<rect x="5.0" y="28.0" width="40.0" height="46.0" rx="5" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.6"/>
+<text x="25.0" y="59.0" text-anchor="middle" fill="#1565c0" font-size="20" font-weight="bold">0</text>
+<rect x="51.0" y="28.0" width="40.0" height="46.0" rx="5" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.6"/>
+<text x="71.0" y="59.0" text-anchor="middle" fill="#1565c0" font-size="20" font-weight="bold">2</text>
+<rect x="97.0" y="28.0" width="40.0" height="46.0" rx="5" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.6"/>
+<text x="117.0" y="59.0" text-anchor="middle" fill="#1565c0" font-size="20" font-weight="bold">4</text>
+<rect x="143.0" y="28.0" width="40.0" height="46.0" rx="5" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.6"/>
+<text x="163.0" y="59.0" text-anchor="middle" fill="#1565c0" font-size="20" font-weight="bold">5</text>
+<rect x="189.0" y="28.0" width="40.0" height="46.0" rx="5" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.6"/>
+<text x="209.0" y="59.0" text-anchor="middle" fill="#1565c0" font-size="20" font-weight="bold">7</text>
+<rect x="37.0" y="104.0" width="78.0" height="44.0" rx="5" fill="#fff" stroke="#e65100" stroke-width="1.8"/>
+<text x="76.0" y="131.6" text-anchor="middle" fill="#e65100" font-size="16">?</text>
+<text x="76.0" y="104.2" text-anchor="middle" fill="#777" font-size="12">십의 자리</text>
+<rect x="125.0" y="104.0" width="78.0" height="44.0" rx="5" fill="#fff" stroke="#e65100" stroke-width="1.8"/>
+<text x="164.0" y="131.6" text-anchor="middle" fill="#e65100" font-size="16">?</text>
+<text x="164.0" y="104.2" text-anchor="middle" fill="#777" font-size="12">일의 자리</text>
+</svg>

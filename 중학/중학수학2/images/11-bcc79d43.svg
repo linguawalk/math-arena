@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 194" font-family="sans-serif" font-size="14">
+<rect width="400" height="194" fill="#fff"/>
+<circle cx="40.0" cy="97.0" r="14" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.4"/>
+<text x="40.0" y="101.9" text-anchor="middle" fill="#1565c0" font-size="14" font-weight="bold">A</text>
+<circle cx="200.0" cy="97.0" r="14" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.4"/>
+<text x="200.0" y="101.9" text-anchor="middle" fill="#1565c0" font-size="14" font-weight="bold">B</text>
+<circle cx="360.0" cy="97.0" r="14" fill="#e3f2fd" stroke="#1565c0" stroke-width="1.4"/>
+<text x="360.0" y="101.9" text-anchor="middle" fill="#1565c0" font-size="14" font-weight="bold">C</text>
+<path d="M54 97.0 Q120.0 -23.0 186 97.0" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<path d="M54 97.0 Q120.0 17.0 186 97.0" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<path d="M54 97.0 Q120.0 57.0 186 97.0" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<path d="M54 97.0 Q120.0 97.0 186 97.0" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<path d="M54 97.0 Q120.0 137.0 186 97.0" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<path d="M54 97.0 Q120.0 177.0 186 97.0" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<path d="M54 97.0 Q120.0 217.0 186 97.0" fill="none" stroke="#1565c0" stroke-width="1.8"/>
+<text x="120.0" y="18.2" text-anchor="middle" fill="#1565c0" font-size="12">7 가지</text>
+<path d="M214 97.0 Q280.0 77.0 346 97.0" fill="none" stroke="#2e7d32" stroke-width="1.8"/>
+<path d="M214 97.0 Q280.0 117.0 346 97.0" fill="none" stroke="#2e7d32" stroke-width="1.8"/>
+<text x="280.0" y="18.2" text-anchor="middle" fill="#2e7d32" font-size="12">2 가지</text>
+</svg>
