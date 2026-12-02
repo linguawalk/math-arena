@@ -83,6 +83,7 @@ section.sec>h2 .pill{flex:none;font-size:13px;font-weight:800;padding:4px 10px;b
 .sec.example>h2 .pill{background:var(--violet-soft);color:var(--violet)}
 .sec.exercise{border-top:5px solid var(--mint)}
 .sec.exercise>h2 .pill{background:var(--mint-soft);color:var(--mint)}
+.sec.exercise>h2 .pill.l1{background:#E6FCF5;color:#087F5B}.sec.exercise>h2 .pill.l2{background:#EDF2FF;color:#364FC7}.sec.exercise>h2 .pill.l3{background:#FFF0F6;color:#C2255C}
 .sec.summary>h2 .pill{background:var(--sky-soft);color:var(--sky)}
 h3{font-size:19px;margin:28px 0 10px;scroll-margin-top:80px}
 h3.level{display:inline-flex;align-items:center;gap:8px;font-size:16px;padding:6px 14px;border-radius:999px;margin:34px 0 12px}
@@ -345,8 +346,15 @@ async function renderChapter(p, cat) {
       for (const [re, k, lab] of SEC) { const mm = t.match(re); if (mm) { kind = k; const num = mm[2] || (mm[1] && /^\d+$/.test(mm[1]) ? mm[1] : ""); pill = lab + (num ? " " + num : ""); break; } }
       cur = document.createElement("section"); cur.className = "sec " + kind; secs.push({ el: cur, h: n, kind, t });
       const title = t.replace(/^(필수\s*)?예제\s*\d+\.\s*|^개념\s*\d+\.\s*/, "");
+      const ex = kind === "exercise" ? t.match(/^연습문제\s*(기본|실력|도전)\s*(\d+)세트\s*[—-]\s*(.*)$/) : null;
+      if (ex) {
+        const L3 = { "기본": ["l1", "🌱"], "실력": ["l2", "💪"], "도전": ["l3", "🔥"] }[ex[1]];
+        n.innerHTML = `<span class="pill ${L3[0]}">${L3[1]} ${ex[1]} ${ex[2]}세트</span><span>${ex[3]}</span>`;
+        n.dataset.short = `${ex[2]}세트 · ${ex[3]}`; cur.lv = ex[1]; cur.lvIcon = L3[1]; secs[secs.length - 1].lv = ex[1]; secs[secs.length - 1].lvIcon = L3[1];
+        cur.classList.add("lv-" + L3[0]); cur.appendChild(n);
+      } else {
       n.innerHTML = (pill ? `<span class="pill">${pill}</span>` : "") + `<span>${n.innerHTML.replace(/^(필수\s*)?예제\s*\d+\.\s*|^개념\s*\d+\.\s*/, "")}</span>`;
-      n.dataset.short = title; cur.appendChild(n);
+      n.dataset.short = title; cur.appendChild(n); }
     } else (cur || pre).appendChild(n);
   });
   secs.forEach(s => $$("h3", s.el).forEach(h => { if (/비슷한 유형/.test(h.textContent)) { h.classList.add("practice"); h.innerHTML = "✏️ 직접 풀어 보기 <small style='font-weight:500;opacity:.8'>· 비슷한 유형</small>"; } const lv={"기본":["l1","🌱 기본"],"실력":["l2","💪 실력"],"도전":["l3","🔥 도전"]}[h.textContent.trim()]; if (lv) { h.classList.add("level", lv[0]); h.textContent = lv[1]; } }));
@@ -358,14 +366,14 @@ async function renderChapter(p, cat) {
   if (pre.textContent.trim()) { const s = document.createElement("section"); s.className = "sec"; s.appendChild(pre); introEls.push(s); }
   secs.forEach(s => {
     if (s.kind === "intro") introEls.push(s.el);
-    else pages.push({ id: s.h.id, title: s.h.dataset.short, kind: s.kind, icon: ICON[s.kind] || "•", els: [s.el] });
+    else pages.push({ id: s.h.id, title: s.h.dataset.short, kind: s.kind, icon: s.lvIcon || ICON[s.kind] || "•", lv: s.lv, els: [s.el] });
   });
 
   // 차례(왼쪽 메뉴): 항목을 누르면 그 쪽만 보인다
-  const grpName = { concept: "개념", example: "예제", exercise: "마무리", summary: "마무리" };
+  const grpName = { concept: "개념", example: "예제", exercise: "연습문제", summary: "마무리" };
   let toc = `<b>이 단원의 차례</b>`, lastGrp = "";
   pages.forEach(pg => {
-    const g = grpName[pg.kind] || "";
+    const g = pg.lv ? "연습문제 · " + pg.lv : (grpName[pg.kind] || "");
     if (g && g !== lastGrp) toc += `<div class="grp">${g}</div>`;
     lastGrp = g;
     toc += `<a href="#${pg.id}" data-id="${pg.id}"><i>${pg.icon}</i><span>${pg.title}</span></a>`;
