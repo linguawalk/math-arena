@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" font-family="sans-serif" font-size="15">
+<rect width="380" height="260" fill="#fff"/>
+<circle cx="192.4" cy="190.7" r="35.3" fill="none" stroke="#9e9e9e" stroke-width="1.4"/>
+<polygon points="200.6,34.0 145.5,226.0 234.5,226.0" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="201.4" y="25.0" text-anchor="middle" fill="#222" font-size="15">A</text>
+<text x="137.1" y="242.2" text-anchor="middle" fill="#222" font-size="15">B</text>
+<text x="242.0" y="242.8" text-anchor="middle" fill="#222" font-size="15">C</text>
+<line x1="192.4" y1="190.7" x2="200.6" y2="34.0" stroke="#2e7d32" stroke-width="1.7" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="192.4" y1="190.7" x2="145.5" y2="226.0" stroke="#2e7d32" stroke-width="1.7" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="192.4" y1="190.7" x2="234.5" y2="226.0" stroke="#2e7d32" stroke-width="1.7" stroke-dasharray="5,4" stroke-linecap="round"/>
+<circle cx="192.4" cy="190.7" r="3" fill="#222"/>
+<text x="192.4" y="182.7" text-anchor="middle" fill="#2e7d32" font-size="15">I</text>
+<path d="M172.7,205.5 A34,34 0 0 0 154.9,193.3" fill="none" stroke="#c62828" stroke-width="1.6"/><text x="172.7" y="191.4" text-anchor="middle" fill="#c62828" font-size="13">37°</text>
+<path d="M208.4,204.1 A34,34 0 0 1 228.6,192.5" fill="none" stroke="#c62828" stroke-width="1.6"/><text x="210.5" y="189.4" text-anchor="middle" fill="#c62828" font-size="13">40°</text>
+<path d="M193.4,59.0 A26,26 0 0 0 205.1,59.6" fill="none" stroke="#c62828" stroke-width="1.6"/><text x="198.6" y="77.9" text-anchor="middle" fill="#c62828" font-size="13">?</text>
+</svg>

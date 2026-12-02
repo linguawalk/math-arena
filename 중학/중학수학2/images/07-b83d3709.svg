@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="sans-serif" font-size="15">
+<rect width="360" height="240" fill="#fff"/>
+<polygon points="134.7,77.8 34.0,162.2 235.4,162.2" fill="none" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<line x1="81.1" y1="116.2" x2="87.6" y2="123.8" stroke="#333" stroke-width="1.6"/>
+<line x1="181.8" y1="123.8" x2="188.2" y2="116.2" stroke="#333" stroke-width="1.6"/>
+<text x="134.7" y="68.8" text-anchor="middle" fill="#222" font-size="15">A</text>
+<text x="20.5" y="171.0" text-anchor="middle" fill="#222" font-size="15">B</text>
+<text x="248.9" y="171.0" text-anchor="middle" fill="#222" font-size="15">C</text>
+<path d="M114.8,94.5 A26,26 0 0 0 154.6,94.5" fill="none" stroke="#c62828" stroke-width="1.6"/><text x="134.7" y="121.8" text-anchor="middle" fill="#c62828" font-size="13">?</text>
+<line x1="235.4" y1="162.2" x2="326.0" y2="162.2" stroke="#333" stroke-width="2" stroke-dasharray="5,4" stroke-linecap="round"/>
+<circle cx="326.0" cy="162.2" r="2.2" fill="#222"/>
+<text x="326.0" y="181.2" text-anchor="middle" fill="#222" font-size="15">D</text>
+<path d="M218.5,148.1 A22,22 0 0 1 257.4,162.2" fill="none" stroke="#c62828" stroke-width="1.6"/><text x="247.4" y="134.4" text-anchor="middle" fill="#c62828" font-size="13">140°</text>
+</svg>

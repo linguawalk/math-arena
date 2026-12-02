@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" font-family="sans-serif" font-size="15">
+<rect width="380" height="260" fill="#fff"/>
+<polygon points="151.8,34.0 93.1,195.0 286.9,195.0" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="170.6" cy="140.8" r="54.2" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<line x1="170.6" y1="140.8" x2="170.6" y2="195.0" stroke="#1565c0" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="170.6" cy="140.8" r="3" fill="#222"/>
+<text x="168.3" y="133.0" text-anchor="middle" fill="#2e7d32" font-size="15">I</text>
+<text x="196.6" y="172.9" text-anchor="middle" fill="#1565c0" font-size="13">r = 4</text>
+<text x="149.3" y="25.2" text-anchor="middle" fill="#222" font-size="15">A</text>
+<text x="81.7" y="208.0" text-anchor="middle" fill="#222" font-size="15">B</text>
+<text x="299.5" y="205.9" text-anchor="middle" fill="#222" font-size="15">C</text>
+<text x="190.0" y="231.0" text-anchor="middle" fill="#c62828" font-size="13">둘레 46 cm</text>
+</svg>

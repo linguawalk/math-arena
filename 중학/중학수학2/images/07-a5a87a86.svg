@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="sans-serif" font-size="15">
+<rect width="360" height="240" fill="#fff"/>
+<polygon points="180.0,34.0 64.0,206.0 296.0,206.0" fill="none" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<line x1="117.8" y1="117.2" x2="126.1" y2="122.8" stroke="#333" stroke-width="1.6"/>
+<line x1="233.9" y1="122.8" x2="242.2" y2="117.2" stroke="#333" stroke-width="1.6"/>
+<text x="180.0" y="25.0" text-anchor="middle" fill="#222" font-size="15">A</text>
+<text x="51.4" y="217.2" text-anchor="middle" fill="#222" font-size="15">B</text>
+<text x="308.6" y="217.2" text-anchor="middle" fill="#222" font-size="15">C</text>
+<path d="M165.5,55.6 A26,26 0 0 0 194.5,55.6" fill="none" stroke="#c62828" stroke-width="1.6"/><text x="180.0" y="78.0" text-anchor="middle" fill="#c62828" font-size="13">68°</text>
+<line x1="64.0" y1="206.0" x2="234.8" y2="115.2" stroke="#555" stroke-width="1.8" stroke-dasharray="5,4" stroke-linecap="round"/>
+<circle cx="234.8" cy="115.2" r="2.2" fill="#222"/>
+<text x="247.6" y="114.7" text-anchor="middle" fill="#222" font-size="15">D</text>
+<path d="M88.0,206.0 A24,24 0 0 0 85.2,194.7" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<path d="M90.5,191.9 A30,30 0 0 0 80.8,181.1" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<path d="M217.1,124.6 A20,20 0 0 0 245.9,131.8" fill="none" stroke="#c62828" stroke-width="1.6"/><text x="226.8" y="152.2" text-anchor="middle" fill="#c62828" font-size="13">?</text>
+</svg>
