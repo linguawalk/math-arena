@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="sans-serif" font-size="15">
+<rect width="360" height="240" fill="#fff"/>
+<polygon points="180.0,34.0 78.8,206.0 281.2,206.0" fill="none" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<line x1="125.1" y1="117.5" x2="133.7" y2="122.5" stroke="#333" stroke-width="1.6"/>
+<line x1="226.3" y1="122.5" x2="234.9" y2="117.5" stroke="#333" stroke-width="1.6"/>
+<text x="180.0" y="25.0" text-anchor="middle" fill="#222" font-size="15">A</text>
+<text x="66.6" y="217.9" text-anchor="middle" fill="#222" font-size="15">B</text>
+<text x="293.4" y="217.9" text-anchor="middle" fill="#222" font-size="15">C</text>
+<path d="M166.8,56.4 A26,26 0 0 0 193.2,56.4" fill="none" stroke="#c62828" stroke-width="1.6"/><text x="180.0" y="78.0" text-anchor="middle" fill="#c62828" font-size="13">?</text>
+<path d="M104.8,206.0 A26,26 0 0 0 92.0,183.6" fill="none" stroke="#c62828" stroke-width="1.6"/><text x="112.7" y="191.6" text-anchor="middle" fill="#c62828" font-size="13">75°</text>
+</svg>

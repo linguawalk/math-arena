@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" font-family="sans-serif" font-size="15">
+<rect width="440" height="210" fill="#fff"/>
+<polygon points="34.0,88.6 50.9,154.1 152.4,154.1" fill="none" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<text x="23.9" y="83.9" text-anchor="middle" fill="#222" font-size="15">A</text>
+<circle cx="34.0" cy="88.6" r="2" fill="#222"/>
+<text x="39.8" y="167.7" text-anchor="middle" fill="#222" font-size="15">B</text>
+<circle cx="50.9" cy="154.1" r="2" fill="#222"/>
+<text x="165.8" y="163.1" text-anchor="middle" fill="#222" font-size="15">C</text>
+<circle cx="152.4" cy="154.1" r="2" fill="#222"/>
+<text x="29.9" y="129.6" text-anchor="middle" fill="#1565c0" font-size="13">4</text>
+<text x="101.6" y="172.1" text-anchor="middle" fill="#1565c0" font-size="13">6</text>
+<text x="99.5" y="115.0" text-anchor="middle" fill="#1565c0" font-size="13">8</text>
+<polygon points="228.5,55.9 253.8,154.1 406.0,154.1" fill="none" stroke="#333" stroke-width="2" stroke-linejoin="round"/>
+<text x="218.4" y="51.1" text-anchor="middle" fill="#222" font-size="15">D</text>
+<circle cx="228.5" cy="55.9" r="2" fill="#222"/>
+<text x="242.8" y="167.7" text-anchor="middle" fill="#222" font-size="15">E</text>
+<circle cx="253.8" cy="154.1" r="2" fill="#222"/>
+<text x="419.4" y="163.1" text-anchor="middle" fill="#222" font-size="15">F</text>
+<circle cx="406.0" cy="154.1" r="2" fill="#222"/>
+<text x="228.5" y="113.2" text-anchor="middle" fill="#1565c0" font-size="13">6</text>
+<text x="329.9" y="172.1" text-anchor="middle" fill="#1565c0" font-size="13">9</text>
+<text x="323.5" y="98.6" text-anchor="middle" fill="#1565c0" font-size="13">12</text>
+</svg>

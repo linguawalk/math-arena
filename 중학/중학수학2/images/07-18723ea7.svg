@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" font-family="sans-serif" font-size="15">
+<rect width="380" height="260" fill="#fff"/>
+<circle cx="190.0" cy="130.0" r="96.0" fill="none" stroke="#bdbdbd" stroke-width="1.2"/>
+<circle cx="174.2" cy="134.3" r="46.6" fill="none" stroke="#a5d6a7" stroke-width="1.2"/>
+<polygon points="157.9,39.5 108.6,180.9 271.4,180.9" fill="none" stroke="#333" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="190.0" y1="130.0" x2="108.6" y2="180.9" stroke="#1565c0" stroke-width="1.6" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="174.2" y1="134.3" x2="108.6" y2="180.9" stroke="#2e7d32" stroke-width="1.6" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="190.0" y1="130.0" x2="271.4" y2="180.9" stroke="#1565c0" stroke-width="1.6" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="174.2" y1="134.3" x2="271.4" y2="180.9" stroke="#2e7d32" stroke-width="1.6" stroke-dasharray="5,4" stroke-linecap="round"/>
+<circle cx="190.0" cy="130.0" r="3" fill="#1565c0"/>
+<circle cx="174.2" cy="134.3" r="3" fill="#2e7d32"/>
+<text x="187.7" y="122.2" text-anchor="middle" fill="#1565c0" font-size="15">O</text>
+<text x="176.5" y="152.1" text-anchor="middle" fill="#2e7d32" font-size="15">I</text>
+<text x="154.8" y="30.9" text-anchor="middle" fill="#222" font-size="15">A</text>
+<text x="96.9" y="193.6" text-anchor="middle" fill="#222" font-size="15">B</text>
+<text x="283.9" y="192.2" text-anchor="middle" fill="#222" font-size="15">C</text>
+<path d="M149.4,64.1 A26,26 0 0 0 174.2,59.8" fill="none" stroke="#c62828" stroke-width="1.6"/><text x="164.5" y="83.0" text-anchor="middle" fill="#c62828" font-size="13">58°</text>
+</svg>
