@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" font-family="sans-serif" font-size="15">
+<rect width="380" height="260" fill="#fff"/>
+<circle cx="178.0" cy="130.0" r="96.0" fill="#f3f8ff" stroke="#1565c0" stroke-width="2.2"/>
+<line x1="178.0" y1="130.0" x2="254.8" y2="72.4" stroke="#2e7d32" stroke-width="1.9" stroke-linecap="round"/>
+<line x1="254.8" y1="72.4" x2="298.0" y2="130.0" stroke="#c62828" stroke-width="2.3" stroke-linecap="round"/>
+<line x1="178.0" y1="130.0" x2="298.0" y2="130.0" stroke="#666" stroke-width="1.6" stroke-dasharray="5,3" stroke-linecap="round"/>
+<polyline points="247.6,77.8 253.0,85.0 260.2,79.6" fill="none" stroke="#333" stroke-width="1.3"/>
+<circle cx="178.0" cy="130.0" r="3" fill="#222"/>
+<text x="171.6" y="145.1" text-anchor="middle" fill="#222" font-size="15">O</text>
+<text x="264.4" y="70.2" text-anchor="middle" fill="#222" font-size="15">T</text>
+<text x="311.0" y="135.0" text-anchor="middle" fill="#222" font-size="15">P</text>
+<text x="209.2" y="96.6" text-anchor="middle" fill="#2e7d32" font-size="13">8</text>
+<text x="286.0" y="99.0" text-anchor="middle" fill="#c62828" font-size="13">x</text>
+<text x="238.0" y="149.0" text-anchor="middle" fill="#555" font-size="13">10</text>
+</svg>
