@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 220" font-family="sans-serif" font-size="15">
+<rect width="380" height="220" fill="#fff"/>
+<line x1="83.5" y1="135.6" x2="296.5" y2="135.6" stroke="#666" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="98.7" cy="135.6" r="3.6" fill="#1565c0"/>
+<circle cx="159.6" cy="135.6" r="3.6" fill="#1565c0"/>
+<circle cx="220.4" cy="135.6" r="3.6" fill="#1565c0"/>
+<circle cx="281.3" cy="135.6" r="3.6" fill="#1565c0"/>
+<circle cx="83.5" cy="38.2" r="3.6" fill="#c62828"/>
+<circle cx="144.3" cy="194.0" r="3.6" fill="#c62828"/>
+<circle cx="205.2" cy="26.0" r="3.6" fill="#c62828"/>
+<circle cx="266.1" cy="189.1" r="3.6" fill="#c62828"/>
+<text x="190.0" y="183.2" text-anchor="middle" fill="#1565c0" font-size="13">한 직선 위의 점 4개</text>
+</svg>
