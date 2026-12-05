@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" font-family="sans-serif" font-size="15">
+<rect width="420" height="300" fill="#fff"/>
+<circle cx="210.0" cy="150.0" r="56.0" fill="none" stroke="#999" stroke-width="1.5"/>
+<circle cx="210.0" cy="94.0" r="5" fill="#1565c0"/>
+<text x="205.3" y="75.7" text-anchor="middle" fill="#222" font-size="13">A</text>
+<circle cx="156.7" cy="132.7" r="5" fill="#1565c0"/>
+<text x="125.4" y="133.7" text-anchor="middle" fill="#222" font-size="13">B</text>
+<circle cx="177.1" cy="195.3" r="5" fill="#1565c0"/>
+<text x="156.0" y="227.6" text-anchor="middle" fill="#222" font-size="13">C</text>
+<circle cx="242.9" cy="195.3" r="5" fill="#1565c0"/>
+<text x="254.7" y="227.6" text-anchor="middle" fill="#222" font-size="13">D</text>
+<circle cx="263.3" cy="132.7" r="5" fill="#1565c0"/>
+<text x="285.2" y="133.7" text-anchor="middle" fill="#222" font-size="13">E</text>
+<text x="210.0" y="276.3" text-anchor="middle" fill="#c62828" font-size="12">회전하여 같으면 같은 배열</text>
+</svg>
