@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" font-family="sans-serif" font-size="15">
+<rect width="420" height="300" fill="#fff"/>
+<polygon points="46.4,233.6 300.9,233.6 373.6,153.6 119.1,153.6" fill="rgba(21,101,192,0.10)" stroke="#90a4ae" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="140.9" y1="117.3" x2="140.9" y2="208.2" stroke="#777" stroke-width="1.5" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="271.8" y1="66.4" x2="271.8" y2="208.2" stroke="#777" stroke-width="1.5" stroke-dasharray="5,4" stroke-linecap="round"/>
+<line x1="140.9" y1="117.3" x2="271.8" y2="66.4" stroke="#c62828" stroke-width="2.8" stroke-linecap="round"/>
+<line x1="140.9" y1="208.2" x2="271.8" y2="208.2" stroke="#1565c0" stroke-width="2.8" stroke-linecap="round"/>
+<circle cx="140.9" cy="117.3" r="4" fill="#222"/>
+<text x="126.4" y="118.6" text-anchor="middle" fill="#222" font-size="14">A</text>
+<circle cx="271.8" cy="66.4" r="4" fill="#222"/>
+<text x="277.3" y="65.9" text-anchor="middle" fill="#222" font-size="14">B</text>
+<circle cx="140.9" cy="208.2" r="4" fill="#222"/>
+<text x="120.9" y="224.1" text-anchor="middle" fill="#222" font-size="14">A'</text>
+<circle cx="271.8" cy="208.2" r="4" fill="#222"/>
+<text x="277.3" y="225.9" text-anchor="middle" fill="#222" font-size="14">B'</text>
+<text x="348.2" y="224.1" text-anchor="middle" fill="#1565c0" font-size="15">α</text>
+</svg>
