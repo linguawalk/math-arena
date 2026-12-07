@@ -38,6 +38,11 @@ a{color:var(--brand)}
 .how b{display:block;font-size:15px;margin-bottom:2px}
 .how small{color:var(--soft);font-size:13.5px;line-height:1.6;display:block}
 .how em{font-style:normal;font-size:22px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:6px 0}
+.tab{font:inherit;font-size:15px;font-weight:600;padding:9px 16px;border-radius:999px;border:1px solid var(--line,#dfe3ee);background:#fff;color:var(--soft,#586079);cursor:pointer}
+.tab:hover{border-color:#5b6ee1;color:#3a4bc4}
+.tab.on{background:#4156d6;border-color:#4156d6;color:#fff}
+@media (max-width:640px){.tabs{flex-wrap:nowrap;overflow-x:auto;margin-right:-16px;padding-right:16px;-webkit-overflow-scrolling:touch}.tab{white-space:nowrap}}
 .course{margin-bottom:44px}
 .course>header{display:flex;align-items:baseline;gap:10px;margin-bottom:14px}
 .course>header h2{margin:0;font-size:24px;letter-spacing:-.5px}
@@ -224,7 +229,10 @@ function renderHome(cat) {
     <div><em>🧭</em><b>예제 풀이</b><small>생각 길잡이와 단계별 풀이</small></div>
     <div><em>✏️</em><b>직접 풀기</b><small>힌트와 정답은 눌러야 보여요</small></div>
   </div>`;
-  for (const c of cat.courses) {
+  const sel = (() => { const q = new URLSearchParams(location.search).get("c"); const l = store.get("course");
+    return cat.courses.find(c => c.id === q) || cat.courses.find(c => c.id === l) || cat.courses[0]; })();
+  h += `<div class="tabs" role="tablist" aria-label="과정 선택">${cat.courses.map(c => `<button role="tab" class="tab${c === sel ? " on" : ""}" data-c="${c.id}" aria-selected="${c === sel}">${c.name}</button>`).join("")}</div>`;
+  for (const c of [sel]) {
     h += `<section class="course" style="--c:${c.color}"><header><h2>${c.name}</h2><span>${c.level}</span></header>`;
     if (!c.units.length) { h += `<div class="soon">준비 중이에요. 중학 수학 1을 마친 뒤 차례로 올라옵니다.</div></section>`; continue; }
     for (const u of c.units) {
@@ -240,6 +248,10 @@ function renderHome(cat) {
   }
   h += `</div><footer>math-arena.org · 내용의 원본은 <a href="https://github.com/linguawalk/math-arena">GitHub</a>의 md 파일입니다.</footer>`;
   app.innerHTML = h;
+  $$(".tab", app).forEach(b => b.addEventListener("click", () => {
+    store.set("course", b.dataset.c); history.replaceState(null, "", "?c=" + b.dataset.c); renderHome(cat);
+    window.scrollTo({ top: Math.min(window.scrollY, 360) });
+  }));
 }
 
 // ───────── md → HTML ─────────
@@ -402,7 +414,7 @@ async function renderChapter(p, cat) {
   document.title = (h1 ? h1.textContent : "math-arena") + " · math-arena";
 
   // 학습 기록, 쪽 전환
-  const seen = store.get("seen") || {}; seen[p] = Date.now(); store.set("seen", seen);
+  const seen = store.get("seen") || {}; seen[p] = Date.now(); store.set("seen", seen); if (me) store.set("course", me.course.id);
   const links = $$("#toc a"), tb = $("#tocbtn"); tb.hidden = false;
   tb.onclick = () => $("#toc").classList.toggle("open");
   const show = (id, scroll = true) => {
